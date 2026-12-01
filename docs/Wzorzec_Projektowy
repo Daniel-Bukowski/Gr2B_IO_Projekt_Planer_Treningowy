@@ -13,7 +13,7 @@ W praktyce treningowej istnieje wiele różnych metod i wzorów obliczania tych 
 
 ## 3. Miejsce zastosowania w systemie
 Wzorzec **Strategia** został zastosowany w **warstwie logiki biznesowej (domenowej)** w przestrzeni nazw `Domena.AnalizaPostepow`:
-* **`IStrategiaObliczaniaPostepu`** (interfejs strategii) – definiuje wspólny kontrakt obliczania wyniku (`Oblicz`) na podstawie kolekcji wykonanych serii (`SeriaCwiczenia`).
+* **`IStrategiaObliczaniaPostepu`** (interfejs strategii) – definiuje wspólny kontrakt obliczania wyniku (`Oblicz`) na podstawie kolekcji wykonanych serii (`Cwiczenie`).
 * **`Strategia1RMEpley`**, **`Strategia1RMBrzycki`**, **`StrategiaSumarycznegoTonazu`** (konkretne strategie) – hermetyzują poszczególne algorytmy matematyczne.
 * **`AnalizatorPostepow`** (kontekst) – przechowuje referencję do aktualnie wybranej strategii, deleguje do niej obliczenia dla sesji treningowej (`Analizuj`) i pozwala na dynamiczną zmianę algorytmu w trakcie działania aplikacji (`UstawStrategie`).
 
