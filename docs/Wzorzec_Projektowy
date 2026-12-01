@@ -4,7 +4,9 @@
 **Strategia (Strategy)**
 
 ## 2. Jaki problem rozwiązuje w projekcie?
-W aplikacji **Planer Treningów** jednym z kluczowych elementów jest analiza postępów użytkownika na podstawie zarejestrowanych serii, powtórzeń oraz obciążeń (m.in. wyliczanie szacowanego rekordu maksymalnego na jedno powtórzenie – 1RM oraz całkowitej objętości treningowej).
+W aplikacji **Planer Treningów** jednym z kluczowych elementów jest analiza postępów użytkownika na podstawie zarejestrowanych sesji treningowych (`Trening`). 
+Każdy trening zawiera listę wybranych ćwiczeń (`Cwiczenie`), a każde ćwiczenie przechowuje własną listę wykonanych serii (`SeriaCwiczenia`) z obciążeniem i liczbą powtórzeń. 
+Na tej podstawie system wylicza m.in. szacowany rekord maksymalny na jedno powtórzenie (1RM) dla konkretnego ćwiczenia oraz sumaryczny tonaż (objętość treningową) dla pojedynczego ćwiczenia lub całej sesji
 
 W praktyce treningowej istnieje wiele różnych metod i wzorów obliczania tych wskaźników (np. wzór Epleya, wzór Brzyckiego dla 1RM czy sumaryczny tonaż dla objętości). Umieszczenie wszystkich wariantów obliczeń w jednej klasie serwisu za pomocą instrukcji warunkowych (`if / else` lub `switch`) prowadziłoby do:
 * łamania zasady **Open/Closed** (każda nowa metryka wymagałaby edycji głównego serwisu),
@@ -13,11 +15,12 @@ W praktyce treningowej istnieje wiele różnych metod i wzorów obliczania tych 
 
 ## 3. Miejsce zastosowania w systemie
 Wzorzec **Strategia** został zastosowany w **warstwie logiki biznesowej (domenowej)** w przestrzeni nazw `Domena.AnalizaPostepow`:
-* **`IStrategiaObliczaniaPostepu`** (interfejs strategii) – definiuje wspólny kontrakt obliczania wyniku (`Oblicz`) na podstawie kolekcji wykonanych serii (`Cwiczenie`).
+* **`Trening`**, **`Cwiczenie`** oraz **`SeriaCwiczenia`** (model domenowy) – hierarchia encji, gdzie `Trening` agreguje listę wybranych ćwiczeń (`DodajCwiczenie`), a każde `Cwiczenie` przechowuje swoją listę serii (`DodajSerie`).
+* **`IStrategiaObliczaniaPostepu`** (interfejs strategii) – definiuje wspólny kontrakt obliczania wyniku (`Oblicz`) dla przekazanego treningu oraz opcjonalnie wybranego ćwiczenia.
 * **`Strategia1RMEpley`**, **`Strategia1RMBrzycki`**, **`StrategiaSumarycznegoTonazu`** (konkretne strategie) – hermetyzują poszczególne algorytmy matematyczne.
-* **`AnalizatorPostepow`** (kontekst) – przechowuje referencję do aktualnie wybranej strategii, deleguje do niej obliczenia dla sesji treningowej (`Analizuj`) i pozwala na dynamiczną zmianę algorytmu w trakcie działania aplikacji (`UstawStrategie`).
+* **`AnalizatorPostepow`** (kontekst) – przechowuje referencję do aktualnie wybranej strategii, deleguje do niej obliczenia (`Analizuj`) i pozwala na dynamiczną zmianę algorytmu w trakcie działania aplikacji (`UstawStrategie`).
 
 ## 4. Dlaczego wybrano ten wzorzec?
-* **Pełna separacja od UI i bazy danych:** Logika obliczeniowa jest całkowicie niezależna od interfejsu **.NET MAUI** oraz bazy **SQLite**, co bezpośrednio ułatwia pisanie testów jednostkowych w **Etapie 3 (TDD)**.
-* **Łatwa rozbudowa:** Dodanie kolejnego wskaźnika (np. średniej intensywności lub innego wzoru 1RM) sprowadza się do utworzenia nowej klasy implementującej `IStrategiaObliczaniaPostepu`.
+* **Pełna separacja od UI i bazy danych:** Logika obliczeniowa oraz model domenowy są całkowicie niezależne od interfejsu **.NET MAUI** oraz bazy **SQLite**, co bezpośrednio ułatwia pisanie testów jednostkowych w **Etapie 3 (TDD)**
+* **Łatwa rozbudowa:** Dodanie kolejnego wskaźnika (np. średniego ciężaru na serię lub innego wzoru 1RM) sprowadza się do utworzenia nowej klasy implementującej `IStrategiaObliczaniaPostepu`.
 * **Elastyczność w czasie rzeczywistym:** Użytkownik może w locie zmieniać sposób przeliczania statystyk w widoku analizy postępów bez przebudowywania modelu danych.
