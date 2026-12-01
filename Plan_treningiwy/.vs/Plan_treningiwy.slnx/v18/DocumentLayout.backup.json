@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\strategie\\analizatorpostepow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\strategie\\analizatorpostepow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\strategie\\istrategiaobliczaniapostepu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\strategie\\istrategiaobliczaniapostepu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\strategie\\strategia1rmbrzycki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\strategie\\strategia1rmbrzycki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\strategie\\strategia1rmepley.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\strategie\\strategia1rmepley.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\strategie\\strategiasumarycznegotonazu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\strategie\\strategiasumarycznegotonazu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\modele\\trening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\modele\\trening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\modele\\seriacwiczenia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\modele\\seriacwiczenia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\domena\\analizapostepow\\modele\\cwiczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:domena\\analizapostepow\\modele\\cwiczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningiwy.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningowy.csproj|c:\\studia\\semestr_5\\io\\gr2b_io_projekt_planer_treningowy\\plan_treningiwy\\plan_treningowy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74931CA8-E2BF-41FE-AE81-B2A0E0FB232A}|Plan_treningowy.csproj|solutionrelative:plan_treningowy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Trening.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\Trening.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Modele\\Trening.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\Trening.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Modele\\Trening.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:27:46.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnalizatorPostepow.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\AnalizatorPostepow.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Strategie\\AnalizatorPostepow.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\AnalizatorPostepow.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Strategie\\AnalizatorPostepow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:27:27.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IStrategiaObliczaniaPostepu.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\IStrategiaObliczaniaPostepu.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Strategie\\IStrategiaObliczaniaPostepu.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\IStrategiaObliczaniaPostepu.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Strategie\\IStrategiaObliczaniaPostepu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:26:25.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Strategia1RMBrzycki.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\Strategia1RMBrzycki.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Strategie\\Strategia1RMBrzycki.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\Strategia1RMBrzycki.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Strategie\\Strategia1RMBrzycki.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:27:00.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Strategia1RMEpley.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\Strategia1RMEpley.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Strategie\\Strategia1RMEpley.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\Strategia1RMEpley.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Strategie\\Strategia1RMEpley.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:26:44.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StrategiaSumarycznegoTonazu.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\StrategiaSumarycznegoTonazu.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Strategie\\StrategiaSumarycznegoTonazu.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Strategie\\StrategiaSumarycznegoTonazu.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Strategie\\StrategiaSumarycznegoTonazu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:27:15.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SeriaCwiczenia.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\SeriaCwiczenia.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Modele\\SeriaCwiczenia.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\SeriaCwiczenia.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Modele\\SeriaCwiczenia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:24:07.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cwiczenie.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\Cwiczenie.cs",
+              "RelativeDocumentMoniker": "Domena\\AnalizaPostepow\\Modele\\Cwiczenie.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Domena\\AnalizaPostepow\\Modele\\Cwiczenie.cs",
+              "RelativeToolTip": "Domena\\AnalizaPostepow\\Modele\\Cwiczenie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:28:03.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:18:59.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Plan_treningowy.csproj",
+              "DocumentMoniker": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
+              "RelativeDocumentMoniker": "Plan_treningowy.csproj",
+              "ToolTip": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
+              "RelativeToolTip": "Plan_treningowy.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T17:25:43.643Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

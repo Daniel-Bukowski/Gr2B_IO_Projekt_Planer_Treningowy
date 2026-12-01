@@ -1,0 +1,16 @@
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\bin\Debug\net10.0\Plan_treningowy.exe
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\bin\Debug\net10.0\Plan_treningowy.deps.json
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\bin\Debug\net10.0\Plan_treningowy.runtimeconfig.json
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\bin\Debug\net10.0\Plan_treningowy.dll
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\bin\Debug\net10.0\Plan_treningowy.pdb
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.AssemblyInfoInputs.cache
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.AssemblyInfo.cs
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.csproj.CoreCompileInputs.cache
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.sourcelink.json
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.dll
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\refint\Plan_treningowy.dll
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.pdb
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_treningowy.genruntimeconfig.cache
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\ref\Plan_treningowy.dll
+C:\Studia\Semestr_5\IO\Gr2B_IO_Projekt_Planer_Treningowy\Plan_treningiwy\obj\Debug\net10.0\Plan_tre.B83FE960.Up2Date
