@@ -1,0 +1,23 @@
+# Uzasadnienie wyboru wzorca projektowego
+
+## 1. Wybrany wzorzec
+**Strategia (Strategy)**
+
+## 2. Jaki problem rozwiązuje w projekcie?
+W aplikacji **Planer Treningów** jednym z kluczowych elementów jest analiza postępów użytkownika na podstawie zarejestrowanych serii, powtórzeń oraz obciążeń (m.in. wyliczanie szacowanego rekordu maksymalnego na jedno powtórzenie – 1RM oraz całkowitej objętości treningowej). 
+
+W praktyce treningowej istnieje wiele różnych metod i wzorów obliczania tych wskaźników (np. wzór Epleya, wzór Brzyckiego dla 1RM czy sumaryczny tonaż dla objętości). Umieszczenie wszystkich wariantów obliczeń w jednej klasie serwisu za pomocą instrukcji warunkowych (`if / else` lub `switch`) prowadziłoby do:
+* łamania zasady **Open/Closed** (każda nowa metryka wymagałaby edycji głównego serwisu),
+* trudności w izolowanym testowaniu jednostkowym (TDD) poszczególnych algorytmów,
+* nieczytelnego i trudnego w utrzymaniu kodu.
+
+## 3. Miejsce zastosowania w systemie
+Wzorzec **Strategia** został zastosowany w **warstwie logiki biznesowej (domenowej)** w module analizy postępów i statystyk treningowych:
+* **`IProgressCalculationStrategy`** (interfejs strategii) – definiuje wspólny kontrakt obliczania wyniku na podstawie listy wykonanych serii (`WorkoutSet`).
+* **`Epley1RMStrategy`**, **`Brzycki1RMStrategy`**, **`TotalVolumeStrategy`** (konkretne strategie) – hermetyzują poszczególne algorytmy matematyczne.
+* **`ProgressAnalyzer`** (kontekst) – przechowuje referencję do aktualnie wybranej strategii, deleguje do niej obliczenia dla sesji treningowej i pozwala na dynamiczną zmianę algorytmu w trakcie działania aplikacji (np. przełączanie widoku wykresu przez użytkownika).
+
+## 4. Dlaczego wybrano ten wzorzec?
+* **Pełna separacja od UI i bazy danych:** Logika obliczeniowa jest całkowicie niezależna od interfejsu **.NET MAUI** oraz bazy **SQLite**, co bezpośrednio ułatwia pisanie testów jednostkowych w **Etapie 3 (TDD)**.
+* **Łatwa rozbudowa:** Dodanie kolejnego wskaźnika (np. średniej intensywności lub innego wzoru 1RM) sprowadza się do utworzenia nowej klasy implementującej `IProgressCalculationStrategy`.
+* **Elastyczność w czasie rzeczywistym:** Użytkownik może w locie zmieniać sposób przeliczania statystyk w widoku analizy postępów bez przebudowywania modelu danych.
