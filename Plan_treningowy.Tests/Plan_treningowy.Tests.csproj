@@ -15,7 +15,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\Plan_treningowy\Plan_treningowy.csproj" />
+		<ProjectReference Include="..\Plan_treningiwy\Plan_treningowy.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
