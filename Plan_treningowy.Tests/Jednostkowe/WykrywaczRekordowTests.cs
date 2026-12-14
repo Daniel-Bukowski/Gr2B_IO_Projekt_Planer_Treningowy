@@ -1,35 +1,24 @@
-﻿using Plan_treningowy.Domena.AnalizaPostepow;
-using Plan_treningiwy.Domena.AnalizaPostepow.Strategie;
+﻿using Plan_treningiwy.Domena.AnalizaPostepow.Strategie;
+using Plan_treningowy.Domena.AnalizaPostepow;
 using Plan_treningowy.Domena.AnalizaPostepow.Modele;
-using System;
-using System.Collections.Generic;
-using System.Text;
+using Plan_treningowy.Domena.AnalizaPostepow.Strategie;
 
 namespace Plan_treningowy.Tests.Jednostkowe;
 
 public class WykrywaczRekordowTests
 {
     [Fact]
-    public void CzyNowyRekord_GdyWynikJestWyższyNizWHistorii_ZwracaTrue()
+    public void CzyNowyRekord_GdyWynikWyzszyNizWHistorii_ZwracaTrue()
     {
-        var historycznyTrening = new Trening("Trening 1", new DateTime(2026, 11, 1));
-        var cwiczenieHistoria = new Cwiczenie("Wyciskanie leżąc");
-        cwiczenieHistoria.DodajSerie(new SeriaCwiczenia(80.0, 5));
-        historycznyTrening.DodajCwiczenie(cwiczenieHistoria);
-
-        var aktualnyTrening = new Trening("Trening 2", new DateTime(2026, 11, 8));
-        var cwiczenieAktualne = new Cwiczenie("Wyciskanie leżąc");
-        cwiczenieAktualne.DodajSerie(new SeriaCwiczenia(90.0, 5));
-        aktualnyTrening.DodajCwiczenie(cwiczenieAktualne);
-
+        var historycznyTrening = UtworzTreningZJednaSeria("Trening 1", new DateTime(2026, 11, 1), "Wyciskanie", 100.0, 5);
+        var aktualnyTrening = UtworzTreningZJednaSeria("Trening 2", new DateTime(2026, 11, 8), "Wyciskanie", 105.0, 5);
         var wykrywacz = new WykrywaczRekordow();
-        var strategia = new Strategia1RMEpley();
 
         var wynik = wykrywacz.CzyNowyRekord(
             aktualnyTrening,
             new[] { historycznyTrening },
-            "Wyciskanie leżąc",
-            strategia);
+            "Wyciskanie",
+            new Strategia1RMEpley());
 
         Assert.True(wynik);
     }
@@ -37,24 +26,15 @@ public class WykrywaczRekordowTests
     [Fact]
     public void CzyNowyRekord_GdyWynikJestRownyLubNizszyNizWHistorii_ZwracaFalse()
     {
-        var historycznyTrening = new Trening("Trening 1", new DateTime(2026, 11, 1));
-        var cwiczenieHistoria = new Cwiczenie("Przysiad");
-        cwiczenieHistoria.DodajSerie(new SeriaCwiczenia(120.0, 5));
-        historycznyTrening.DodajCwiczenie(cwiczenieHistoria);
-
-        var aktualnyTrening = new Trening("Trening 2", new DateTime(2026, 11, 8));
-        var cwiczenieAktualne = new Cwiczenie("Przysiad");
-        cwiczenieAktualne.DodajSerie(new SeriaCwiczenia(120.0, 5));
-        aktualnyTrening.DodajCwiczenie(cwiczenieAktualne);
-
+        var historycznyTrening = UtworzTreningZJednaSeria("Trening 1", new DateTime(2026, 11, 1), "Przysiad", 120.0, 5);
+        var aktualnyTrening = UtworzTreningZJednaSeria("Trening 2", new DateTime(2026, 11, 8), "Przysiad", 120.0, 5);
         var wykrywacz = new WykrywaczRekordow();
-        var strategia = new Strategia1RMEpley();
 
         var wynik = wykrywacz.CzyNowyRekord(
             aktualnyTrening,
             new[] { historycznyTrening },
             "Przysiad",
-            strategia);
+            new Strategia1RMEpley());
 
         Assert.False(wynik);
     }
@@ -62,38 +42,44 @@ public class WykrywaczRekordowTests
     [Fact]
     public void CzyNowyRekord_GdyHistoriaJestPusta_ZwracaTrueDlaDodatniegoWyniku()
     {
-        var aktualnyTrening = new Trening("Pierwszy trening", new DateTime(2026, 11, 1));
-        var cwiczenie = new Cwiczenie("Martwy ciąg");
-        cwiczenie.DodajSerie(new SeriaCwiczenia(100.0, 5));
-        aktualnyTrening.DodajCwiczenie(cwiczenie);
-
+        var aktualnyTrening = UtworzTreningZJednaSeria("Pierwszy trening", new DateTime(2026, 11, 1), "Martwy ciąg", 100.0, 5);
         var wykrywacz = new WykrywaczRekordow();
-        var strategia = new StrategiaSumarycznegoTonazu();
 
         var wynik = wykrywacz.CzyNowyRekord(
             aktualnyTrening,
-            Enumerable.Empty<Trening>(),
+            Array.Empty<Trening>(),
             "Martwy ciąg",
-            strategia);
+            new StrategiaSumarycznegoTonazu());
 
         Assert.True(wynik);
     }
 
     [Fact]
-    public void CzyNowyRekord_GdyCwiczenieNieWystepujeWAktualnymTreningu_ZwracaFalse()
+    public void CzyNowyRekord_GdyAktualnyWynikWynosiZero_ZwracaFalse()
     {
-        var aktualnyTrening = new Trening("Trening B", new DateTime(2026, 11, 2));
-        aktualnyTrening.DodajCwiczenie(new Cwiczenie("Podciąganie"));
-
+        var aktualnyTrening = new Trening("Pusty trening", new DateTime(2026, 11, 1));
         var wykrywacz = new WykrywaczRekordow();
-        var strategia = new Strategia1RMEpley();
 
         var wynik = wykrywacz.CzyNowyRekord(
             aktualnyTrening,
-            Enumerable.Empty<Trening>(),
-            "Wyciskanie leżąc",
-            strategia);
+            Array.Empty<Trening>(),
+            "Wyciskanie",
+            new Strategia1RMBrzycki());
 
         Assert.False(wynik);
+    }
+
+    private static Trening UtworzTreningZJednaSeria(
+        string nazwaTreningu,
+        DateTime data,
+        string nazwaCwiczenia,
+        double ciezar,
+        int powtorzenia)
+    {
+        var trening = new Trening(nazwaTreningu, data);
+        var cwiczenie = new Cwiczenie(nazwaCwiczenia);
+        cwiczenie.DodajSerie(new SeriaCwiczenia(ciezar, powtorzenia));
+        trening.DodajCwiczenie(cwiczenie);
+        return trening;
     }
 }
