@@ -14,6 +14,15 @@ public class WykrywaczRekordow
         string nazwaCwiczenia,
         IStrategiaObliczaniaPostepu strategia)
     {
-        throw new NotImplementedException();
+        double wynikAktualny = strategia.Oblicz(aktualnyTrening, nazwaCwiczenia);
+        if (wynikAktualny <= 0)
+            return false;
+
+        double najlepszyHistoryczny = historiaTreningow
+            .Select(t => strategia.Oblicz(t, nazwaCwiczenia))
+            .DefaultIfEmpty(0.0)
+            .Max();
+
+        return wynikAktualny > najlepszyHistoryczny;
     }
 }
