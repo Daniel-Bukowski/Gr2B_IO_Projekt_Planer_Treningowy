@@ -1,0 +1,19 @@
+﻿using Plan_treningowy.Domena.AnalizaPostepow.Modele;
+using Plan_treningowy.Domena.AnalizaPostepow.Strategie;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Plan_treningowy.Domena.AnalizaPostepow;
+
+public class WykrywaczRekordow
+{
+    public bool CzyNowyRekord(
+        Trening aktualnyTrening,
+        IEnumerable<Trening> historiaTreningow,
+        string nazwaCwiczenia,
+        IStrategiaObliczaniaPostepu strategia)
+    {
+        throw new NotImplementedException();
+    }
+}
