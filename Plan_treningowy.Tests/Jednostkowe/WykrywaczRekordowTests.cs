@@ -5,7 +5,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Plan_treningowy.Tests;
+namespace Plan_treningowy.Tests.Jednostkowe;
 
 public class WykrywaczRekordowTests
 {
