@@ -1,0 +1,477 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie
+  name: Plan_treningiwy.Domena.AnalizaPostepow.Strategie
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.html
+  commentId: N:Plan_treningiwy.Domena.AnalizaPostepow.Strategie
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie
+  nameWithType: Plan_treningiwy.Domena.AnalizaPostepow.Strategie
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow
+  name: AnalizatorPostepow
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html
+  commentId: T:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow
+  nameWithType: AnalizatorPostepow
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.#ctor(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  name: AnalizatorPostepow(IStrategiaObliczaniaPostepu)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow__ctor_Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.#ctor(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  name.vb: New(IStrategiaObliczaniaPostepu)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.AnalizatorPostepow(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.New(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  nameWithType: AnalizatorPostepow.AnalizatorPostepow(IStrategiaObliczaniaPostepu)
+  nameWithType.vb: AnalizatorPostepow.New(IStrategiaObliczaniaPostepu)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.#ctor*
+  name: AnalizatorPostepow
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow__ctor_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.AnalizatorPostepow
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.New
+  nameWithType: AnalizatorPostepow.AnalizatorPostepow
+  nameWithType.vb: AnalizatorPostepow.New
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name: Analizuj(Trening, string?)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_Analizuj_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_String_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name.vb: Analizuj(Trening, String)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, string?)
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, String)
+  nameWithType: AnalizatorPostepow.Analizuj(Trening, string?)
+  nameWithType.vb: AnalizatorPostepow.Analizuj(Trening, String)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj*
+  name: Analizuj
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_Analizuj_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.Analizuj
+  nameWithType: AnalizatorPostepow.Analizuj
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii
+  name: PobierzNazweAktualnejStrategii()
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_PobierzNazweAktualnejStrategii
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii()
+  nameWithType: AnalizatorPostepow.PobierzNazweAktualnejStrategii()
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii*
+  name: PobierzNazweAktualnejStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_PobierzNazweAktualnejStrategii_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.PobierzNazweAktualnejStrategii
+  nameWithType: AnalizatorPostepow.PobierzNazweAktualnejStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  name: UstawStrategie(IStrategiaObliczaniaPostepu)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_UstawStrategie_Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie(Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  nameWithType: AnalizatorPostepow.UstawStrategie(IStrategiaObliczaniaPostepu)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie*
+  name: UstawStrategie
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_AnalizatorPostepow_UstawStrategie_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.UstawStrategie
+  nameWithType: AnalizatorPostepow.UstawStrategie
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki
+  name: Strategia1RMBrzycki
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html
+  commentId: T:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki
+  nameWithType: Strategia1RMBrzycki
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMBrzycki_NazwaStrategii
+  commentId: P:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii
+  nameWithType: Strategia1RMBrzycki.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii*
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMBrzycki_NazwaStrategii_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.NazwaStrategii
+  nameWithType: Strategia1RMBrzycki.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name: Oblicz(Trening, string?)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMBrzycki_Oblicz_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_String_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name.vb: Oblicz(Trening, String)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, string?)
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, String)
+  nameWithType: Strategia1RMBrzycki.Oblicz(Trening, string?)
+  nameWithType.vb: Strategia1RMBrzycki.Oblicz(Trening, String)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz*
+  name: Oblicz
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMBrzycki_Oblicz_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.Oblicz
+  nameWithType: Strategia1RMBrzycki.Oblicz
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley
+  name: Strategia1RMEpley
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html
+  commentId: T:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley
+  nameWithType: Strategia1RMEpley
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMEpley_NazwaStrategii
+  commentId: P:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii
+  nameWithType: Strategia1RMEpley.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii*
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMEpley_NazwaStrategii_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.NazwaStrategii
+  nameWithType: Strategia1RMEpley.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name: Oblicz(Trening, string?)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMEpley_Oblicz_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_String_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name.vb: Oblicz(Trening, String)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, string?)
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, String)
+  nameWithType: Strategia1RMEpley.Oblicz(Trening, string?)
+  nameWithType.vb: Strategia1RMEpley.Oblicz(Trening, String)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz*
+  name: Oblicz
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_Strategia1RMEpley_Oblicz_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.Oblicz
+  nameWithType: Strategia1RMEpley.Oblicz
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu
+  name: StrategiaSumarycznegoTonazu
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html
+  commentId: T:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu
+  nameWithType: StrategiaSumarycznegoTonazu
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_StrategiaSumarycznegoTonazu_NazwaStrategii
+  commentId: P:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii
+  nameWithType: StrategiaSumarycznegoTonazu.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii*
+  name: NazwaStrategii
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_StrategiaSumarycznegoTonazu_NazwaStrategii_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.NazwaStrategii
+  nameWithType: StrategiaSumarycznegoTonazu.NazwaStrategii
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name: Oblicz(Trening, string?)
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_StrategiaSumarycznegoTonazu_Oblicz_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_String_
+  commentId: M:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name.vb: Oblicz(Trening, String)
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, string?)
+  fullName.vb: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, String)
+  nameWithType: StrategiaSumarycznegoTonazu.Oblicz(Trening, string?)
+  nameWithType.vb: StrategiaSumarycznegoTonazu.Oblicz(Trening, String)
+- uid: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz*
+  name: Oblicz
+  href: api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html#Plan_treningiwy_Domena_AnalizaPostepow_Strategie_StrategiaSumarycznegoTonazu_Oblicz_
+  commentId: Overload:Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz
+  isSpec: "True"
+  fullName: Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.Oblicz
+  nameWithType: StrategiaSumarycznegoTonazu.Oblicz
+- uid: Plan_treningowy.Domena.AnalizaPostepow
+  name: Plan_treningowy.Domena.AnalizaPostepow
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.html
+  commentId: N:Plan_treningowy.Domena.AnalizaPostepow
+  fullName: Plan_treningowy.Domena.AnalizaPostepow
+  nameWithType: Plan_treningowy.Domena.AnalizaPostepow
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele
+  name: Plan_treningowy.Domena.AnalizaPostepow.Modele
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.html
+  commentId: N:Plan_treningowy.Domena.AnalizaPostepow.Modele
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele
+  nameWithType: Plan_treningowy.Domena.AnalizaPostepow.Modele
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie
+  name: Cwiczenie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html
+  commentId: T:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie
+  nameWithType: Cwiczenie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.#ctor(System.String,System.String)
+  name: Cwiczenie(string, string)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie__ctor_System_String_System_String_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.#ctor(System.String,System.String)
+  name.vb: New(String, String)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Cwiczenie(string, string)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.New(String, String)
+  nameWithType: Cwiczenie.Cwiczenie(string, string)
+  nameWithType.vb: Cwiczenie.New(String, String)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.#ctor*
+  name: Cwiczenie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie__ctor_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Cwiczenie
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.New
+  nameWithType: Cwiczenie.Cwiczenie
+  nameWithType.vb: Cwiczenie.New
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie(Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia)
+  name: DodajSerie(SeriaCwiczenia)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_DodajSerie_Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie(Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie(Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia)
+  nameWithType: Cwiczenie.DodajSerie(SeriaCwiczenia)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie*
+  name: DodajSerie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_DodajSerie_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.DodajSerie
+  nameWithType: Cwiczenie.DodajSerie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa
+  name: Nazwa
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Nazwa
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa
+  nameWithType: Cwiczenie.Nazwa
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa*
+  name: Nazwa
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Nazwa_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Nazwa
+  nameWithType: Cwiczenie.Nazwa
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis
+  name: Opis
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Opis
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis
+  nameWithType: Cwiczenie.Opis
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis*
+  name: Opis
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Opis_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Opis
+  nameWithType: Cwiczenie.Opis
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie
+  name: Serie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Serie
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie
+  nameWithType: Cwiczenie.Serie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie*
+  name: Serie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_Serie_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.Serie
+  nameWithType: Cwiczenie.Serie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia
+  name: SeriaCwiczenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html
+  commentId: T:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia
+  nameWithType: SeriaCwiczenia
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.#ctor(System.Double,System.Int32)
+  name: SeriaCwiczenia(double, int)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia__ctor_System_Double_System_Int32_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.#ctor(System.Double,System.Int32)
+  name.vb: New(Double, Integer)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.SeriaCwiczenia(double, int)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.New(Double, Integer)
+  nameWithType: SeriaCwiczenia.SeriaCwiczenia(double, int)
+  nameWithType.vb: SeriaCwiczenia.New(Double, Integer)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.#ctor*
+  name: SeriaCwiczenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia__ctor_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.SeriaCwiczenia
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.New
+  nameWithType: SeriaCwiczenia.SeriaCwiczenia
+  nameWithType.vb: SeriaCwiczenia.New
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg
+  name: CiezarKg
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia_CiezarKg
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg
+  nameWithType: SeriaCwiczenia.CiezarKg
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg*
+  name: CiezarKg
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia_CiezarKg_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.CiezarKg
+  nameWithType: SeriaCwiczenia.CiezarKg
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia
+  name: Powtorzenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia_Powtorzenia
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia
+  nameWithType: SeriaCwiczenia.Powtorzenia
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia*
+  name: Powtorzenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_SeriaCwiczenia_Powtorzenia_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.Powtorzenia
+  nameWithType: SeriaCwiczenia.Powtorzenia
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening
+  name: Trening
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html
+  commentId: T:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening
+  nameWithType: Trening
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.#ctor(System.String,System.DateTime)
+  name: Trening(string, DateTime)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening__ctor_System_String_System_DateTime_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.#ctor(System.String,System.DateTime)
+  name.vb: New(String, Date)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Trening(string, System.DateTime)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.New(String, Date)
+  nameWithType: Trening.Trening(string, DateTime)
+  nameWithType.vb: Trening.New(String, Date)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.#ctor*
+  name: Trening
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening__ctor_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Trening
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.New
+  nameWithType: Trening.Trening
+  nameWithType.vb: Trening.New
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia
+  name: Cwiczenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Cwiczenia
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia
+  nameWithType: Trening.Cwiczenia
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia*
+  name: Cwiczenia
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Cwiczenia_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Cwiczenia
+  nameWithType: Trening.Cwiczenia
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data
+  name: Data
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Data
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data
+  nameWithType: Trening.Data
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data*
+  name: Data
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Data_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Data
+  nameWithType: Trening.Data
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie(Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie)
+  name: DodajCwiczenie(Cwiczenie)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_DodajCwiczenie_Plan_treningowy_Domena_AnalizaPostepow_Modele_Cwiczenie_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie(Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie(Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie)
+  nameWithType: Trening.DodajCwiczenie(Cwiczenie)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie*
+  name: DodajCwiczenie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_DodajCwiczenie_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.DodajCwiczenie
+  nameWithType: Trening.DodajCwiczenie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa
+  name: Nazwa
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Nazwa
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa
+  nameWithType: Trening.Nazwa
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa*
+  name: Nazwa
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_Nazwa_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.Nazwa
+  nameWithType: Trening.Nazwa
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie(System.String)
+  name: PobierzCwiczenie(string)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_PobierzCwiczenie_System_String_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie(System.String)
+  name.vb: PobierzCwiczenie(String)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie(string)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie(String)
+  nameWithType: Trening.PobierzCwiczenie(string)
+  nameWithType.vb: Trening.PobierzCwiczenie(String)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie*
+  name: PobierzCwiczenie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html#Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_PobierzCwiczenie_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.PobierzCwiczenie
+  nameWithType: Trening.PobierzCwiczenie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie
+  name: Plan_treningowy.Domena.AnalizaPostepow.Strategie
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.html
+  commentId: N:Plan_treningowy.Domena.AnalizaPostepow.Strategie
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie
+  nameWithType: Plan_treningowy.Domena.AnalizaPostepow.Strategie
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu
+  name: IStrategiaObliczaniaPostepu
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html
+  commentId: T:Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu
+  nameWithType: IStrategiaObliczaniaPostepu
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii
+  name: NazwaStrategii
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html#Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_NazwaStrategii
+  commentId: P:Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii
+  nameWithType: IStrategiaObliczaniaPostepu.NazwaStrategii
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii*
+  name: NazwaStrategii
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html#Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_NazwaStrategii_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.NazwaStrategii
+  nameWithType: IStrategiaObliczaniaPostepu.NazwaStrategii
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name: Oblicz(Trening, string?)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html#Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_Oblicz_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_String_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.String)
+  name.vb: Oblicz(Trening, String)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, string?)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, String)
+  nameWithType: IStrategiaObliczaniaPostepu.Oblicz(Trening, string?)
+  nameWithType.vb: IStrategiaObliczaniaPostepu.Oblicz(Trening, String)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz*
+  name: Oblicz
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html#Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_Oblicz_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.Oblicz
+  nameWithType: IStrategiaObliczaniaPostepu.Oblicz
+- uid: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow
+  name: WykrywaczRekordow
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.html
+  commentId: T:Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow
+  nameWithType: WykrywaczRekordow
+- uid: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.Collections.Generic.IEnumerable{Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening},System.String,Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  name: CzyNowyRekord(Trening, IEnumerable<Trening>, string, IStrategiaObliczaniaPostepu)
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.html#Plan_treningowy_Domena_AnalizaPostepow_WykrywaczRekordow_CzyNowyRekord_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening_System_Collections_Generic_IEnumerable_Plan_treningowy_Domena_AnalizaPostepow_Modele_Trening__System_String_Plan_treningowy_Domena_AnalizaPostepow_Strategie_IStrategiaObliczaniaPostepu_
+  commentId: M:Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening,System.Collections.Generic.IEnumerable{Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening},System.String,Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  name.vb: CzyNowyRekord(Trening, IEnumerable(Of Trening), String, IStrategiaObliczaniaPostepu)
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, System.Collections.Generic.IEnumerable<Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening>, string, Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  fullName.vb: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord(Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening, System.Collections.Generic.IEnumerable(Of Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening), String, Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu)
+  nameWithType: WykrywaczRekordow.CzyNowyRekord(Trening, IEnumerable<Trening>, string, IStrategiaObliczaniaPostepu)
+  nameWithType.vb: WykrywaczRekordow.CzyNowyRekord(Trening, IEnumerable(Of Trening), String, IStrategiaObliczaniaPostepu)
+- uid: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord*
+  name: CzyNowyRekord
+  href: api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.html#Plan_treningowy_Domena_AnalizaPostepow_WykrywaczRekordow_CzyNowyRekord_
+  commentId: Overload:Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord
+  isSpec: "True"
+  fullName: Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.CzyNowyRekord
+  nameWithType: WykrywaczRekordow.CzyNowyRekord

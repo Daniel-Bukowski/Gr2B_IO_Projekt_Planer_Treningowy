@@ -1,0 +1,232 @@
+{
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
+  "source_base_path": "C:/Users/Pixel/Desktop/sem 5/io/zad/docs/docfx_ustawienia",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow",
+      "Summary": "<p sourcefile=\"api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.AnalizatorPostepow.yml\" sourcestartlinenumber=\"1\">Klasa kontekstu wzorca Strategia zarządzająca wybranym algorytmem analizy postępów treningowych.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki",
+      "Summary": "<p sourcefile=\"api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMBrzycki.yml\" sourcestartlinenumber=\"1\">Strategia szacująca maksymalny ciężar na jedno powtórzenie (1RM) za pomocą wzoru Brzyckiego.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley",
+      "Summary": "<p sourcefile=\"api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.Strategia1RMEpley.yml\" sourcestartlinenumber=\"1\">Strategia szacująca maksymalny ciężar na jedno powtórzenie (1RM) za pomocą wzoru Epleya.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu",
+      "Summary": "<p sourcefile=\"api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.StrategiaSumarycznegoTonazu.yml\" sourcestartlinenumber=\"1\">Strategia obliczająca całkowity tonaż (objętość treningową) jako sumę iloczynów ciężaru i powtórzeń.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningiwy.Domena.AnalizaPostepow.Strategie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningiwy.Domena.AnalizaPostepow.Strategie",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie",
+      "Summary": "<p sourcefile=\"api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Cwiczenie.yml\" sourcestartlinenumber=\"1\">Reprezentuje pojedyncze ćwiczenie wykonane podczas treningu wraz z jego seriami.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia",
+      "Summary": "<p sourcefile=\"api/Plan_treningowy.Domena.AnalizaPostepow.Modele.SeriaCwiczenia.yml\" sourcestartlinenumber=\"1\">Reprezentuje pojedynczą serię ćwiczenia wraz z użytym ciężarem i liczbą powtórzeń.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening",
+      "Summary": "<p sourcefile=\"api/Plan_treningowy.Domena.AnalizaPostepow.Modele.Trening.yml\" sourcestartlinenumber=\"1\">Reprezentuje pojedynczą sesję treningową zawierającą listę wykonanych ćwiczeń.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Modele.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Modele",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu",
+      "Summary": "<p sourcefile=\"api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.IStrategiaObliczaniaPostepu.yml\" sourcestartlinenumber=\"1\">Interfejs wzorca Strategia definiujący algorytm obliczania postępów treningowych.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.Strategie.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.Strategie",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow",
+      "Summary": "<p sourcefile=\"api/Plan_treningowy.Domena.AnalizaPostepow.WykrywaczRekordow.yml\" sourcestartlinenumber=\"1\">Odpowiada za wykrywanie nowych rekordów osobistych (PR) na podstawie historii treningów.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Plan_treningowy.Domena.AnalizaPostepow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Plan_treningowy.Domena.AnalizaPostepow",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

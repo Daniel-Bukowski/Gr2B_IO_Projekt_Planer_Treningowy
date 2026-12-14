@@ -1,0 +1,32 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../../Plan_treningiwy",
+          "files": [ "Plan_treningowy.csproj" ]
+        }
+      ],
+      "dest": "api",
+      "includePrivateMembers": false,
+      "disableGitFeatures": true,
+      "namespaceLayout": "flattened"
+    }
+  ],
+  "build": {
+    "content": [
+      { "files": [ "api/**.yml" ] },
+      { "files": [ "index.md", "toc.yml" ] }
+    ],
+    "output": "../dokumentacja_kodu",
+    "template": [ "statictoc" ],
+    "globalMetadata": {
+      "_appName": "Planer Treningowy",
+      "_appTitle": "Planer Treningowy - dokumentacja kodu",
+      "_appFooter": "Planer Treningowy - Gr2B - dokumentacja wygenerowana z komentarzy XML (DocFX)",
+      "_enableSearch": true,
+      "_disableContribution": true
+    },
+    "disableGitFeatures": true
+  }
+}
