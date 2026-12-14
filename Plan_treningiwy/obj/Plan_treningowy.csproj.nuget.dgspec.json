@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj": {}
+    "E:\\Planer Treningowy\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj": {}
   },
   "projects": {
-    "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj": {
+    "E:\\Planer Treningowy\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
+        "projectUniqueName": "E:\\Planer Treningowy\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
         "projectName": "Plan_treningowy",
-        "projectPath": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
-        "packagesPath": "C:\\Users\\kutny\\.nuget\\packages\\",
-        "outputPath": "C:\\Studia\\Semestr_5\\IO\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\obj\\",
+        "projectPath": "E:\\Planer Treningowy\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\Plan_treningowy.csproj",
+        "packagesPath": "C:\\Users\\Ljukasz\\.nuget\\packages\\",
+        "outputPath": "E:\\Planer Treningowy\\Gr2B_IO_Projekt_Planer_Treningowy\\Plan_treningiwy\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\kutny\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Ljukasz\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Plan_treningowy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f94d933afecac3f2cd85516c624f7355599c4b40")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5b6cf2b90a20995d2f7a95082cb8471d7f7c10a3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Plan_treningowy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Plan_treningowy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
